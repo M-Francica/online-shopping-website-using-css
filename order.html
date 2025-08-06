@@ -1,0 +1,35 @@
+<html>
+<head>
+ <title>Franjo - Dress Shopping</title>
+ <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+ <h1>Franjo Shopping App</h1>
+<nav>
+ <a href="home.html">home</a>
+ <a href="pro.html">product details</a>
+ <a href="order.html">My orders</a>
+ <a href="login.html">Login</a>
+ <a href="#">Signup</a>
+ </nav>
+ <header id="order"> 
+    <h2>Order Now</h2>
+ </header>
+ <form>
+ <label for="name">Full Name:</label><br>
+ <input type="text" id="name" name="name"><br><br>
+ <label for="address">Shipping Address:</label><br>
+ <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
+ <label for="size">Select Size:</label><br>
+ <select id="size" name="size">
+ <option value="S">Small (S)</option>
+ <option value="M">Medium (M)</option>
+ <option value="L">Large (L)</option>
+ <option value="XL">Extra Large (XL)</option>
+ </select><br><br>
+ <label for="quantity">Quantity:</label><br>
+ <input type="number" id="quantity" name="quantity" min="1" value="1"><br><br>
+ <input type="submit" value="Place Order">
+ </form>
+</body>
+</html>
